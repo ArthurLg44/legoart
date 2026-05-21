@@ -1,0 +1,24 @@
+---
+import ContactForm from "@/components/react/ContactForm";
+import SectionHeading from "@/components/ui/SectionHeading.astro";
+import { profile } from "@/data/profile";
+---
+
+<section class="border-y border-slate-200 bg-slate-50 py-16 md:py-24" id="contact">
+  <div class="section-shell grid gap-10 lg:grid-cols-[0.85fr_1.15fr]">
+    <div>
+      <SectionHeading
+        eyebrow="Contact"
+        title="Parlons d'un site simple, utile et bien cadré."
+        description="Décrivez votre activité, votre besoin ou votre recherche de profil. Je vous répondrai avec une prochaine étape claire."
+      />
+      <div class="mt-8 rounded-md border border-slate-200 bg-white p-5 text-sm text-slate-700 shadow-sm">
+        <p class="font-semibold text-slate-950">{profile.email}</p>
+        <p class="mt-2">{profile.availability}</p>
+      </div>
+    </div>
+    <div class="rounded-md border border-slate-200 bg-white p-5 shadow-sm md:p-6">
+      <ContactForm client:load />
+    </div>
+  </div>
+</section>

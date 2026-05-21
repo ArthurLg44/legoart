@@ -1,0 +1,25 @@
+---
+import { navigation } from "@/data/navigation";
+import { profile } from "@/data/profile";
+
+const year = new Date().getFullYear();
+---
+
+<footer class="bg-slate-950 py-10 text-white">
+  <div class="section-shell flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+    <div>
+      <p class="font-semibold">{profile.brand}</p>
+      <p class="mt-2 text-sm text-slate-300">{profile.name} · {profile.location}</p>
+    </div>
+    <div class="flex flex-wrap gap-x-5 gap-y-3">
+      {
+        navigation.map((item) => (
+          <a class="text-sm text-slate-300 transition hover:text-white" href={item.href}>
+            {item.label}
+          </a>
+        ))
+      }
+    </div>
+    <p class="text-sm text-slate-400">© {year}</p>
+  </div>
+</footer>

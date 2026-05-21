@@ -1,0 +1,24 @@
+---
+import SectionHeading from "@/components/ui/SectionHeading.astro";
+import { profile } from "@/data/profile";
+---
+
+<section class="border-y border-slate-200 bg-[#f7f5ef] py-16 md:py-24" id="a-propos">
+  <div class="section-shell grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
+    <SectionHeading eyebrow="À propos" title="Un profil junior, sérieux et proche du terrain." />
+    <div class="space-y-5 text-lg leading-8 text-slate-700">
+      <p>
+        Je suis {profile.name}, développeur web junior basé à Nantes. Je construis des interfaces sobres,
+        accessibles et faciles à maintenir.
+      </p>
+      <p>
+        Mon objectif est d'aider les petites structures à obtenir un site qui explique bien leur activité,
+        inspire confiance et fonctionne correctement sur mobile.
+      </p>
+      <p>
+        Je cherche aussi une équipe où continuer à progresser en CDI, avec une attention particulière pour le
+        front-end, l'intégration et la qualité d'expérience.
+      </p>
+    </div>
+  </div>
+</section>
